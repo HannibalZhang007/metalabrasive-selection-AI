@@ -4,7 +4,7 @@
 
 金属磨料智能选型计算器 — 公开站点：https://hannibalzhang007.github.io/metalabrasive-selection-AI/
 
-**Proprietary — © 2026 Hannibal Zhang / FENGERDA. All rights reserved.** See [LICENSE](./LICENSE).
+**Proprietary — © 2026 Hannibal Zhang. All rights reserved.** See [LICENSE](./LICENSE).
 
 ---
 

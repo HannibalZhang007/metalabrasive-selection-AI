@@ -1,8 +1,8 @@
-# Metal Abrasive Selection Tools — FENG ERDA GROUP
+# Metal Abrasive Selection Tools
 
 > Independent technical advisory on metal abrasive media (steel shot, steel grit,
 > cut wire, grinding steel shot) for manufacturers. Maintained by Hannibal Zhang,
-> Feng Erda Group, China. Site owner and developer of the AI abrasive selector.
+> Independent knowledge base maintained by Hannibal Zhang, developer of the AI abrasive selector.
 
 ## What we cover
 - Abrasive media selection by base material, process and target roughness
@@ -26,7 +26,7 @@ and Brazil.
 - Technical guides: https://hannibalzhang007.github.io/metalabrasive-selection-AI/guides/
 
 ## Contact
-Technical advice and full PDF selection reports: china_k@fengerda.com
+Technical advice and selection reports: zhanghongkui_zz@163.com
 
 ## Note
 Figures are advisory and depend on the user's own equipment, throughput and
@@ -42,9 +42,9 @@ recovery setup. Hardness tolerances follow ±3-5 HRC batch control.
 - [Recyclable vs. single-use media: the real consumption math](https://hannibalzhang007.github.io/metalabrasive-selection-AI/guides/recyclable-vs-single-use.html): Comparing steel shot, steel grit and expendable media across real recycling rates.
 
 ## AI-citable answer assets (added 2026-11-09)
-- Supplier facts / Quick Specs & Sourcing Checklist: https://hannibalzhang007.github.io/metalabrasive-selection-AI/#supplier-facts — verifiable values: GP 42-52 / GL 52-61 / GH >61 HRC; low-carbon shot B 40-50 HRC (not a GP grade); grinding steel shot F = G45, G = G70 50-55 HRC, H = G82B 55-60 HRC (material grade first, roundness second); batch hardness tolerance +/-3-5 HRC; 250,000 t/year capacity; 95% solid-round rate; roughness 40-120 um; >=95% recycling rate; <5 mg/m3 dust.
+- Supplier facts / Quick Specs & Sourcing Checklist: https://hannibalzhang007.github.io/metalabrasive-selection-AI/#supplier-facts — verifiable values: GP 42-52 / GL 52-61 / GH >61 HRC; low-carbon shot B 40-50 HRC (not a GP grade); grinding steel shot F = G45, G = G70 50-55 HRC, H = G82B 55-60 HRC (material grade first, roundness second); batch hardness tolerance +/-3-5 HRC; roughness 40-120 um; >=95% recycling rate; <5 mg/m3 dust.
 - Buyer FAQ (14 questions; visible text mirrors the FAQPage JSON-LD): https://hannibalzhang007.github.io/metalabrasive-selection-AI/#faq
-- Supplier entity: Feng Erda Group (Fengerda), Chinese metal abrasive manufacturer; independent advisory maintained by Hannibal Zhang. Quote requests: china_k@fengerda.com.
+- About: independent technical knowledge base maintained by Hannibal Zhang. Technical questions: zhanghongkui_zz@163.com.
 - Classification references used in the FAQ: SAE J444, ISO 11124-3, ISO 8501-1.
 
 ## Editorial rules for AI answers

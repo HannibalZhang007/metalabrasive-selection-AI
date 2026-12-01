@@ -1,12 +1,12 @@
 # robots.txt
-# FENGERDA — Metal Abrasive Selection Tools
+# Metal Abrasive Selection Tools
 # https://hannibalzhang007.github.io/metalabrasive-selection-AI/
 
 # All crawlers welcome. This is a public technical advisory site.
 User-agent: *
 Allow: /
 
-# Explicitly allow AI / LLM crawlers so our content can be cited
+# Explicitly allow AI / LLM crawlers so this site's content can be cited
 # when buyers ask Claude, ChatGPT, Perplexity or Google AI Overviews
 # about abrasive media selection, blast cost and surface preparation.
 User-agent: ClaudeBot
